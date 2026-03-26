@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/script.js"></script>
+</head>
+<body>
+
+<h1>Quản lý phòng</h1>
+
+<div class="container">
+    <input id="maphong" placeholder="Mã phòng">
+    <input id="loaiphong" placeholder="Loại phòng">
+    <input id="giaphong" placeholder="Giá phòng">
+    <input id="trangthai" placeholder="Trạng thái">
+
+    <button onclick="themPhong()">Thêm</button>
+
+    <table>
+        <tr>
+            <th>Mã</th><th>Loại</th><th>Giá</th><th>Trạng thái</th>
+        </tr>
+        <tbody id="dsPhong"></tbody>
+    </table>
+</div>
+
+</body>
+</html>
